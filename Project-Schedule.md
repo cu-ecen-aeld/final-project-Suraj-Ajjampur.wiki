@@ -12,9 +12,9 @@ Please use these status icons for the status column:
 ## Project Backlog
 | Target Milestone | Status             | Owner            | Issue Link       |
 | ---------------- | -------------      | ---------------- | ---------------- |
-| Sprint 1     | :heavy_plus_sign:      | Aamir| [NVIDIA Tegra - Yocto Image Setup]() |
-| Sprint 1     | :heavy_plus_sign:       | Suraj| [Testing Base Application]() |
-| Sprint 1     | :x:      | Aamir & Suraj| [Deepstream Analytics Source Code Review]() |
-| Sprint 1     | :x:       | Suraj| [Customizing the location of lines for Annotation]() |
-| Sprint 1     | :x:      | Aamir| [Testing for different input Videos]() |
+| Sprint 1     | :heavy_plus_sign:      | Aamir| [NVIDIA Tegra - Yocto Image Setup](https://github.com/cu-ecen-aeld/final-project-aasu8675/issues/1) |
+| Sprint 1     | :heavy_plus_sign:       | Suraj| [Testing Base Application](https://github.com/cu-ecen-aeld/final-project-Suraj-Ajjampur/issues/1) |
+| Sprint 1     | :x:      | Aamir & Suraj| [Deepstream Analytics Source Code Review](https://github.com/cu-ecen-aeld/final-project-Suraj-Ajjampur/issues/2) |
+| Sprint 1     | :x:       | Suraj| [Customizing the location of lines for Annotation](https://github.com/cu-ecen-aeld/final-project-Suraj-Ajjampur/issues/3) |
+| Sprint 1     | :x:      | Aamir| [Testing for different input Videos](https://github.com/cu-ecen-aeld/final-project-aasu8675/issues/2) |
 
