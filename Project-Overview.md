@@ -48,4 +48,4 @@ Aamir Suhail Burhan (Embedded Firmware Engineer) (Email: [aasu8675@colorado.edu]
 
 
 # Schedule Page
-[Page Link] (https://github.com/cu-ecen-aeld/final-project-Suraj-Ajjampur/wiki/Project-Schedule)
+[Page Link](https://github.com/cu-ecen-aeld/final-project-Suraj-Ajjampur/wiki/Project-Schedule)
