@@ -1,12 +1,22 @@
 # Project Overview
+The primary aim of this project is to showcase a fundamental AI and computer vision setup on an embedded system using Docker. We have chosen the deepstream-nvdsanalytics-docker repository as our demonstration tool to illustrate the practical implementation of AI and computer vision technologies in a compact and cost-effective manner. 
 
 ## Project Goals 
-
+* Building custom Linux images for hardware using Yocto
+* Customize the Deepstream configuration file to use the RTSP output sink
+* Use a CSI/USB camera to capture video
+* Using a deepstream sdk to provide a security-based application alert system.
 
 ## Project Motivation
+As AI and computer vision continue to revolutionize various sectors, understanding and implementing these technologies on accessible platforms like the Jetson Nano becomes increasingly important. This project not only serves as a practical introduction to these domains but also demonstrates the feasibility of high-level AI applications on cost-effective hardware.
 
 ## Block Diagram
 
+## Keywords 
+1. Deepstream - DeepStream is a streaming analytic toolkit to build AI-powered applications. It takes the streaming data as input - from USB/CSI camera, video from file or streams over RTSP, and uses AI and computer vision to generate insights from pixels for better understanding of the environment.
+[[1]](https://docs.nvidia.com/metropolis/deepstream/dev-guide/text/DS_Overview.html)
+
+2. Docker - Docker is a software platform that allows you to build, test, and deploy applications quickly. Docker packages software into standardized units called [containers](https://aws.amazon.com/containers/) that have everything the software needs to run including libraries, system tools, code, and runtime. Using Docker, you can quickly deploy and scale applications into any environment and know your code will run.
 
 # Target Build System
 We plan to use Yocto as the build system for our project.
@@ -15,6 +25,9 @@ We plan to use Yocto as the build system for our project.
 We plan on using Jetson Nano 2GB developer kit as the hardware platform for our project.
 
 We have borrowed 2 of these from the E-store from ECEE department.
+
+Raspberry Pi Camera to Capture Images.
+
 
 # Open Source Projects Used
 
@@ -49,4 +62,4 @@ Aamir Suhail Burhan (Embedded Firmware Engineer) (Email: [aasu8675@colorado.edu]
 
 
 # Schedule Page
-[Page Link](https://github.com/cu-ecen-aeld/final-project-Suraj-Ajjampur/wiki/Project-Schedule)
+The link to the schedule is given [here](https://github.com/cu-ecen-aeld/final-project-Suraj-Ajjampur/wiki/Project-Schedule)
