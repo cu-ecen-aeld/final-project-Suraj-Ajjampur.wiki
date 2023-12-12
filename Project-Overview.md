@@ -6,12 +6,13 @@ The primary aim of this project is to showcase a fundamental AI and computer vis
 * Customize the Deepstream configuration file to use the RTSP output sink
 * Use a CSI/USB camera to capture video
 * Using a deepstream sdk to provide a security-based application alert system.
+* Develop a GPIO Device Driver which would be used to interface a buzzer to serve as an alert
 
 ## Project Motivation
 As AI and computer vision continue to revolutionize various sectors, understanding and implementing these technologies on accessible platforms like the Jetson Nano becomes increasingly important. This project not only serves as a practical introduction to these domains but also demonstrates the feasibility of high-level AI applications on cost-effective hardware.
 
 ## Block Diagram
-![image](https://github.com/cu-ecen-aeld/final-project-Suraj-Ajjampur/assets/134313353/66561512-0e3c-4fb5-b93d-4b7bf6c933b3)
+![Final_Project_Block_Diagram](https://github.com/cu-ecen-aeld/final-project-Suraj-Ajjampur/assets/123521880/042f295b-cd98-452c-b26f-8114ada5728b)
 
 ## Keywords 
 1. Deepstream - DeepStream is a streaming analytic toolkit to build AI-powered applications. It takes the streaming data as input - from USB/CSI camera, video from file or streams over RTSP, and uses AI and computer vision to generate insights from pixels for better understanding of the environment.
@@ -20,14 +21,14 @@ As AI and computer vision continue to revolutionize various sectors, understandi
 2. Docker - Docker is a software platform that allows you to build, test, and deploy applications quickly. Docker packages software into standardized units called [containers](https://aws.amazon.com/containers/) that have everything the software needs to run including libraries, system tools, code, and runtime. Using Docker, you can quickly deploy and scale applications into any environment and know your code will run.
 
 # Target Build System
-We plan to use Yocto as the build system for our project.
+We used Yocto as a Build System. The distro used for our project is based on NVIDIA's TEGRA distribution
 
 # Hardware Platform
-We plan on using Jetson Nano 2GB developer kit as the hardware platform for our project.
+We used a Jetson Nano 2GB developer kit as the hardware platform for our project.
 
 We have borrowed 2 of these from the E-store from ECEE department.
 
-Raspberry Pi Camera to Capture Images.
+A logitech C270 Camera will be used to capture Videos
 
 
 # Open Source Projects Used
@@ -36,15 +37,19 @@ Raspberry Pi Camera to Capture Images.
 
 * [deepstream-nvdsanalytics-docker](https://github.com/cu-ecen-aeld/deepstream-nvdsanalytics-docker) - Demonstrates the use of NVIDIA deepstream nvdsanalytics sample application, modified to build and run via docker.
 
+* [GPIO Device Driver Reference](https://github.com/MaanasMDK/RPI_GPIO_Driver/tree/master/Linux/Device_Driver/GPIO-in-Linux-Device-Driver) - Reference to a GPIO Device Driver we used as a base for our Project.
+
 # Previously Discussed Content
 * Custom Linux Image build creation using Yocto (Assignments 6, 7, 8 and 9)
 
 # New Content
 * Building a Linux image for the hardware platform [Jetson Nano 2GB]
 * AI and computer vision deployment using docker
+* Addition of custom layers into Yocto Image
+* GPIO Device Driver
 
 # Shared Material
-* [NVIDIA-Jetson-Nano-Deepstream---Docker-Example](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/NVIDIA-Jetson-Nano-Deepstream---Docker-Example) - Wiki Page which gives intructions to a starter project that demonstrates a basic AI and computer vision deployment using docker on an embedded device 
+* [NVIDIA-Jetson-Nano-Deepstream---Docker-Example](https://github.com/cu-ecen-aeld/yocto-assignments-base/wiki/NVIDIA-Jetson-Nano-Deepstream---Docker-Example) - Wiki Page which gives instructions to a starter project that demonstrates a basic AI and computer vision deployment using docker on an embedded device 
 
 # Source Code Organization
 
