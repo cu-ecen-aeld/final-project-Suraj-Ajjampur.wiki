@@ -12,7 +12,9 @@ The primary aim of this project is to showcase a fundamental AI and computer vis
 As AI and computer vision continue to revolutionize various sectors, understanding and implementing these technologies on accessible platforms like the Jetson Nano becomes increasingly important. This project not only serves as a practical introduction to these domains but also demonstrates the feasibility of high-level AI applications on cost-effective hardware.
 
 ## Block Diagram
-![Final_Project_Block_Diagram](https://github.com/cu-ecen-aeld/final-project-Suraj-Ajjampur/assets/123521880/042f295b-cd98-452c-b26f-8114ada5728b)
+![Final_Project_Block_Diagram](https://github.com/cu-ecen-aeld/final-project-Suraj-Ajjampur/assets/123521880/bcf2b990-75a1-4890-822c-623979fc9d05)
+
+
 
 ## Keywords 
 1. Deepstream - DeepStream is a streaming analytic toolkit to build AI-powered applications. It takes the streaming data as input - from USB/CSI camera, video from file or streams over RTSP, and uses AI and computer vision to generate insights from pixels for better understanding of the environment.
