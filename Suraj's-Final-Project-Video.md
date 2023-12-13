@@ -6,20 +6,22 @@ See <TODO: insert link to video>
 
 The video demonstrates:
 
-- Setup of widget X
-- Connect to widget X using widget Y
-- Show feature Z of Widget X
+- Working of the Demo Project
+- Packages added to demo-image-full through bitbaking steps, including video node.
+- Automated video capture on the Jetson nano host image.
+- RTSP capture steps taken.
 
 # Challenges
 My most difficult challenge when implementing this project were:
 
-- Challenge 1
-- Challenge 2
-- ...
+- Understanding the docker environment and tying it with the Jetson Nano Board(host)
+- Adding packages and testing it incrementally was a challenge
 
 # Lessons Learned
 The most important topics I learned from this project were:
 
-- Lesson 1
-- Lesson 2
-- ...
+- Understood docker containers
+- RTSP video pipelining dependencies
+- Setting up layers in a yocto Image.
+- Different types of init package manager.
+- Setup of the OE4T Tegra Demo Distro
