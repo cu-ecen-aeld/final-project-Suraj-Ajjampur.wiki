@@ -68,3 +68,7 @@ Aamir Suhail Burhan (Embedded Firmware Engineer) (Email: [aasu8675@colorado.edu]
 
 # Schedule Page
 The link to the schedule is given [here](https://github.com/cu-ecen-aeld/final-project-Suraj-Ajjampur/wiki/Project-Schedule)
+
+# Final Project Video
+- Link to Suraj's Demo Video Wiki Page: https://github.com/cu-ecen-aeld/final-project-Suraj-Ajjampur/wiki/Suraj's-Final-Project-Video
+- Link to Aamir's Demo Video Wiki Page: https://github.com/cu-ecen-aeld/final-project-aasu8675/wiki/Aamir's-Final-Project-Video
