@@ -1,5 +1,5 @@
 # Overview
-This page provide's an overview of <studentname's> contribution to the AESD Final Project
+This page provide's an overview of Suraj's contribution to the AESD Final Project
 
 # Video Outline
 See <TODO: insert link to video>
