@@ -74,6 +74,5 @@ The link to the schedule is given [here](https://github.com/cu-ecen-aeld/final-p
 - Link to Aamir's Demo Video Wiki Page: https://github.com/cu-ecen-aeld/final-project-aasu8675/wiki/Aamir's-Final-Project-Video
 
 # Future Work
-- RTSP output 
 - Capturing the camera input within the docker container
 - RTSP output sink 
