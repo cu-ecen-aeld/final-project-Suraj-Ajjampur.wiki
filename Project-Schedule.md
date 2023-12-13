@@ -20,7 +20,7 @@ Please use these status icons for the status column:
 | Sprint 2     | :heavy_check_mark:      | Aamir| [Build a driver to interface a GPIO based buzzer with the Jetson Nano](https://github.com/cu-ecen-aeld/final-project-aasu8675/issues/4) |
 | Sprint 2     | :heavy_check_mark:      | Suraj| [Change camera input and RTSP output stream for a custom application](https://github.com/cu-ecen-aeld/final-project-Suraj-Ajjampur/issues/4) |
 | Sprint 3     | :heavy_check_mark:      | Aamir| [Integrate device driver code and change application code to integrate it](https://github.com/cu-ecen-aeld/final-project-aasu8675/issues/5) |
-| Sprint 3     | :heavy_plus_sign:      | Suraj| [RTSP Testing and verification](https://github.com/cu-ecen-aeld/final-project-Suraj-Ajjampur/issues/5) |
-| Sprint 3     | :heavy_plus_sign:      | Suraj| [Camera Integration](https://github.com/cu-ecen-aeld/final-project-Suraj-Ajjampur/issues/6) |
+| Sprint 3     | :heavy_check_mark:      | Suraj| [RTSP Testing and verification](https://github.com/cu-ecen-aeld/final-project-Suraj-Ajjampur/issues/5) |
+| Sprint 3     | :heavy_check_mark:      | Suraj| [Camera Integration](https://github.com/cu-ecen-aeld/final-project-Suraj-Ajjampur/issues/6) |
 
 
